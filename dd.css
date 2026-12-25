@@ -1,0 +1,65 @@
+body {
+    background-color: black;
+    color: white;
+}
+
+.color {
+    color: white;
+}
+
+.bor1 {
+    border: 3px solid darkgreen;
+    border-radius: 20px 
+    
+}
+
+.bor2 {
+    border: 3px solid darkgreen;
+    border-radius: 20px;
+}
+
+.bor3 {
+    border: 3px solid darkgreen;
+    border-radius: 20px;
+}
+
+.bor4 {
+    border: 3px solid darkgreen;
+    border-radius: 20px;
+}
+
+.bor5 {
+    border: 3px solid darkgreen;
+    border-radius: 20px;
+
+    
+}
+
+.bor6 {
+    border: 3px solid darkgreen;
+    border-radius: 20px;
+
+}
+
+.bor7 {
+    border: 3px solid darkgreen;
+    border-radius: 20px;
+    
+
+
+}
+
+.bor8 {
+    border: 3px solid darkgreen;
+    border-radius: 20px;
+}
+
+.bor9 {
+    border: 3px solid darkgreen;
+    border-radius: 20px;
+}
+
+.bor10 {
+    border: 3px solid darkgreen;
+    border-radius: 20px;
+}
